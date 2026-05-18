@@ -1,6 +1,8 @@
 package com.deploy.pertemuan11.repository;
 
-import org.springframework.context.annotation.Profile;
+
+
+import com.deploy.pertemuan11.model.Profile;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

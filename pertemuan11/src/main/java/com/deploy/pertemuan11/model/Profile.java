@@ -1,3 +1,4 @@
+package com.deploy.pertemuan11.model;
 import com.deploy.pertemuan11.model.User;
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
