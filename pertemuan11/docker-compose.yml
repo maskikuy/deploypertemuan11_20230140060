@@ -1,0 +1,30 @@
+version: '3.8'
+services:
+  app:
+    image: rizkygusti/pertemuan11-app:latest
+    container_name: pertemuan11_app
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_DATASOURCE_URL=jdbc:postgresql://db:5432/praktikum_db
+      - SPRING_DATASOURCE_USERNAME=praktikum_user
+      - SPRING_DATASOURCE_PASSWORD=12345
+    depends_on:
+      - db
+    restart: unless-stopped
+
+  db:
+    image: postgres:15-alpine
+    container_name: pertemuan11_db
+    environment:
+      - POSTGRES_USER=praktikum_user
+      - POSTGRES_PASSWORD=12345
+      - POSTGRES_DB=praktikum_db
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
