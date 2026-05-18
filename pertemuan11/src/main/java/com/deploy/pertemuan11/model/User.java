@@ -19,6 +19,6 @@ public class User {
     private String id;
     private String username;;
     private String Password;
-    @OneToOne(mappedBy = "users", cascade = CascadeType.ALL
-    private Profile profile)
+    @OneToOne(mappedBy = "users", cascade = CascadeType.ALL)
+    private Profile profile;
 }
